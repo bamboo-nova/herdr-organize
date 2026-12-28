@@ -1,0 +1,6 @@
+{
+  "name": "herdr-organize",
+  "version": "0.1.0",
+  "description": "Group the coding agents running in herdr into tasks by what they are working on, then, after you approve, gather each task into its own workspace and name the agents.",
+  "skills": "./.agents/skills/"
+}

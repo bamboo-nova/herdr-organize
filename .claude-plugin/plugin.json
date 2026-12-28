@@ -1,0 +1,19 @@
+{
+  "name": "herdr-organize",
+  "version": "0.1.0",
+  "description": "Group the coding agents running in herdr into tasks by what they are working on, then, after you approve, gather each task into its own workspace and name the agents.",
+  "author": {
+    "name": "bamboo-nova"
+  },
+  "repository": "https://github.com/bamboo-nova/herdr-organize",
+  "license": "Apache-2.0",
+  "skills": [
+    "./.agents/skills"
+  ],
+  "keywords": [
+    "herdr",
+    "coding-agents",
+    "multi-agent",
+    "workspace"
+  ]
+}

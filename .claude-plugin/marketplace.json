@@ -1,0 +1,21 @@
+{
+  "name": "bamboo-nova-herdr-tools",
+  "description": "Marketplace for plugins that organize coding agents in herdr.",
+  "owner": {
+    "name": "bamboo-nova"
+  },
+  "plugins": [
+    {
+      "name": "herdr-organize",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Group the coding agents running in herdr into tasks by what they are working on, then, after you approve, gather each task into its own workspace and name the agents. Install it in Claude Code, Codex CLI, Devin, or any agent that supports Agent Skills.",
+      "keywords": [
+        "herdr",
+        "coding-agents",
+        "multi-agent",
+        "workspace"
+      ]
+    }
+  ]
+}

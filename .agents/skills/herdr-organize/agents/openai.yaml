@@ -1,0 +1,5 @@
+interface:
+  display_name: "herdr Organize"
+  short_description: "Group herdr agents into task workspaces after approval"
+policy:
+  allow_implicit_invocation: false
